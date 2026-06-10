@@ -38,23 +38,18 @@ echo '現在は' . $year . '年' . $month . '月' . $day . '日 ' . $hour . '時
 
 // Q4 条件分岐-1 if文
 
-<?php
 $device = 'windows';
 
-if ($device === 'windows') 
-
-{echo '使用OSは、windowsです。';}
-
-else {if ($device === 'mac') { echo '使用OSは、macです。';}
-
-else{echo 'どちらでもありません。';}
+if ($device === 'windows' || $device === 'mac') {
+    
+    echo '使用OSは、' . $device . 'です。';
+} else {
+    echo 'どちらでもありません。';
 }
-
-?>
 
 // Q5 条件分岐-2 三項演算子
 $age = 24;
-$message = ($age > 18) ? '成人です。' : '未成年です。';
+$message = ($age > 17) ? '成人です。' : '未成年です。';
 
 echo $message;
 
