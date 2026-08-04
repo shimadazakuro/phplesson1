@@ -17,9 +17,10 @@ echo $personalInfos[1]['name'] . 'の電話番号は' . $personalInfos[1]['tel']
 
 echo "{$number}番目の{$info['name']}のメールアドレスは{$info['mail']}で、電話番号は{$info['tel']}です。\n";
 
-$personalInfos[0]['age'] = $ageList[0];
-$personalInfos[1]['age'] = $ageList[1];
-$personalInfos[2]['age'] = $ageList[2];
+foreach ($personalInfos as $key => $info) {
+   
+    $personalInfos[$key]['age'] = $ageList[$key];
+}
 // Q3 オブジェクト-1
 $student= new Student(120,'山田隆夫');
 
